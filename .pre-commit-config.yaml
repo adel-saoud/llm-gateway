@@ -9,7 +9,7 @@ repos:
       - id: check-added-large-files
 
   - repo: https://github.com/astral-sh/ruff-pre-commit
-    rev: 25bcf95026b96e2dd3c0aec3090c3d6ef6ca2e6c  # frozen: v0.17.3
+    rev: 9026c9127e153371d7a78dfcb0c45ae2046a3d10  # frozen: v0.17.6
     hooks:
       - id: ruff-check
         args: [--fix]
@@ -38,7 +38,7 @@ repos:
       - id: gitleaks
 
   - repo: https://github.com/commitizen-tools/commitizen
-    rev: 0c47f153e36705819b4d819508fa913d979c1ccc  # frozen: v4.19.3
+    rev: fb3d172721d67324b2b85cce07abe9caa3cea492  # frozen: v4.20.1
     hooks:
       - id: commitizen
         stages: [commit-msg]
